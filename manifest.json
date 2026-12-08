@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Saturn",
+    "description": "Material You theme: soft tonal surfaces, an animated Saturn in the corner, a play button that changes shape. Optional live colors from matugen without restarting Spotify.",
+    "preview": "preview.png",
+    "readme": "README.md",
+    "usercss": "Saturn/user.css",
+    "schemes": "Saturn/color.ini",
+    "include": ["https://raw.githubusercontent.com/makaka393/spicetify-saturn/main/Saturn/theme.js"],
+    "authors": [{ "name": "makaka393", "url": "https://github.com/makaka393" }],
+    "tags": ["material-you", "matugen", "dark", "animated"]
+  },
+  {
+    "name": "Saturn Lyrics",
+    "description": "Synced lyrics page (Spotify, then LRCLIB) with prefetch for the next track and a button in the player bar.",
+    "preview": "preview.png",
+    "readme": "README.md",
+    "authors": [{ "name": "makaka393", "url": "https://github.com/makaka393" }],
+    "tags": ["lyrics", "synced"]
+  }
+]
